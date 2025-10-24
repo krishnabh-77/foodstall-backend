@@ -1,0 +1,864 @@
+[
+  {
+    "_id": "2f434267f48c4cf28fb0622d",
+    "name": "Rahul Foods",
+    "location": {
+      "city": "Roorkee",
+      "area": "Solanipuram",
+      "latitude": 30.013635,
+      "longitude": 77.8414
+    },
+    "food_type": [
+      "pani puri"
+    ],
+    "description": "Famous for pani puri, pani puri in Solanipuram, Roorkee.",
+    "recommended_by": [],
+    "created_at": "2025-10-03T14:30:22.181Z"
+  },
+  {
+    "_id": "51ec2fd571e2435abfbd733e",
+    "name": "Deepak Point",
+    "location": {
+      "city": "Dehradun",
+      "area": "ISBT",
+      "latitude": 30.179695,
+      "longitude": 77.930417
+    },
+    "food_type": [
+      "samosa",
+      "dosa"
+    ],
+    "description": "Famous for samosa, dosa in ISBT, Dehradun.",
+    "recommended_by": [],
+    "created_at": "2025-10-01T14:30:22.182Z"
+  },
+  {
+    "_id": "7083410452fb4412b571713e",
+    "name": "Sakshi Point",
+    "location": {
+      "city": "Roorkee",
+      "area": "Transport Nagar",
+      "latitude": 30.110251,
+      "longitude": 78.052364
+    },
+    "food_type": [
+      "samosa",
+      "kulfi"
+    ],
+    "description": "Famous for samosa, kulfi in Transport Nagar, Roorkee.",
+    "recommended_by": [],
+    "created_at": "2025-09-29T14:30:22.182Z"
+  },
+  {
+    "_id": "95323649907c453d899b2bb0",
+    "name": "Simran Point",
+    "location": {
+      "city": "Dehradun",
+      "area": "Rajpur Road",
+      "latitude": 30.238996,
+      "longitude": 77.972713
+    },
+    "food_type": [
+      "kathi roll",
+      "dosa"
+    ],
+    "description": "Famous for kathi roll, dosa, kathi roll in Rajpur Road, Dehradun.",
+    "recommended_by": [],
+    "created_at": "2025-09-29T14:30:22.183Z"
+  },
+  {
+    "_id": "c056b7fd6b454125b24efc34",
+    "name": "Mohit Point",
+    "location": {
+      "city": "Dehradun",
+      "area": "Garhi Cantt",
+      "latitude": 30.118053,
+      "longitude": 77.891585
+    },
+    "food_type": [
+      "kathi roll",
+      "tandoori momo",
+      "chaat"
+    ],
+    "description": "Famous for kathi roll, tandoori momo, chaat in Garhi Cantt, Dehradun.",
+    "recommended_by": [],
+    "created_at": "2025-09-30T14:30:22.183Z"
+  },
+  {
+    "_id": "85949182a40346d09a39fffd",
+    "name": "Rohit Point",
+    "location": {
+      "city": "Roorkee",
+      "area": "Civil Lines",
+      "latitude": 30.132961,
+      "longitude": 77.95201
+    },
+    "food_type": [
+      "noodles",
+      "momos"
+    ],
+    "description": "Famous for noodles, momos in Civil Lines, Roorkee.",
+    "recommended_by": [],
+    "created_at": "2025-10-06T14:30:22.183Z"
+  },
+  {
+    "_id": "1333dd49804b46ca8b3458c3",
+    "name": "Neha Corner",
+    "location": {
+      "city": "Roorkee",
+      "area": "Solanipuram",
+      "latitude": 30.146645,
+      "longitude": 77.856716
+    },
+    "food_type": [
+      "samosa",
+      "noodles"
+    ],
+    "description": "Famous for samosa, samosa, noodles in Solanipuram, Roorkee.",
+    "recommended_by": [],
+    "created_at": "2025-10-01T14:30:22.183Z"
+  },
+  {
+    "_id": "feed31abc429404a87a3b177",
+    "name": "Deepak Stall",
+    "location": {
+      "city": "Roorkee",
+      "area": "Ram Nagar",
+      "latitude": 29.969752,
+      "longitude": 77.802507
+    },
+    "food_type": [
+      "tandoori momo",
+      "dosa"
+    ],
+    "description": "Famous for tandoori momo, dosa in Ram Nagar, Roorkee.",
+    "recommended_by": [],
+    "created_at": "2025-10-04T14:30:22.183Z"
+  },
+  {
+    "_id": "d546cfa957664409b2433b15",
+    "name": "Rohit Point",
+    "location": {
+      "city": "Roorkee",
+      "area": "Ram Nagar",
+      "latitude": 30.393007,
+      "longitude": 77.807099
+    },
+    "food_type": [
+      "momos",
+      "tandoori momo"
+    ],
+    "description": "Famous for momos, tandoori momo in Ram Nagar, Roorkee.",
+    "recommended_by": [],
+    "created_at": "2025-10-01T14:30:22.183Z"
+  },
+  {
+    "_id": "b281fa2dbb824ff6baca47ad",
+    "name": "Karan Point",
+    "location": {
+      "city": "Dehradun",
+      "area": "Garhi Cantt",
+      "latitude": 30.097609,
+      "longitude": 77.934855
+    },
+    "food_type": [
+      "kulfi",
+      "chaat"
+    ],
+    "description": "Famous for kulfi, chaat, chaat in Garhi Cantt, Dehradun.",
+    "recommended_by": [],
+    "created_at": "2025-10-08T14:30:22.183Z"
+  },
+  {
+    "_id": "dac94caed13941b997e92224",
+    "name": "Priya Point",
+    "location": {
+      "city": "Roorkee",
+      "area": "Solanipuram",
+      "latitude": 29.961176,
+      "longitude": 78.023035
+    },
+    "food_type": [
+      "kathi roll",
+      "chaat"
+    ],
+    "description": "Famous for kathi roll, chaat in Solanipuram, Roorkee.",
+    "recommended_by": [],
+    "created_at": "2025-09-29T14:30:22.183Z"
+  },
+  {
+    "_id": "56145081dd2f4b3bae70e766",
+    "name": "Mohit Point",
+    "location": {
+      "city": "Dehradun",
+      "area": "Clock Tower",
+      "latitude": 30.198216,
+      "longitude": 77.848733
+    },
+    "food_type": [
+      "momos",
+      "pani puri",
+      "dosa"
+    ],
+    "description": "Famous for momos, pani puri, dosa in Clock Tower, Dehradun.",
+    "recommended_by": [],
+    "created_at": "2025-09-30T14:30:22.183Z"
+  },
+  {
+    "_id": "d6aa057971e8439ea1cf29eb",
+    "name": "Ankit Foods",
+    "location": {
+      "city": "Dehradun",
+      "area": "Clock Tower",
+      "latitude": 30.229893,
+      "longitude": 77.876787
+    },
+    "food_type": [
+      "momos",
+      "noodles"
+    ],
+    "description": "Famous for momos, noodles in Clock Tower, Dehradun.",
+    "recommended_by": [],
+    "created_at": "2025-09-30T14:30:22.183Z"
+  },
+  {
+    "_id": "411d448af91e4157b0052c90",
+    "name": "Rohit Stall",
+    "location": {
+      "city": "Roorkee",
+      "area": "Civil Lines",
+      "latitude": 30.280983,
+      "longitude": 77.843289
+    },
+    "food_type": [
+      "pani puri",
+      "kulfi"
+    ],
+    "description": "Famous for pani puri, kulfi in Civil Lines, Roorkee.",
+    "recommended_by": [],
+    "created_at": "2025-10-07T14:30:22.183Z"
+  },
+  {
+    "_id": "c1719e56884542cb8d6d22de",
+    "name": "Rahul Point",
+    "location": {
+      "city": "Dehradun",
+      "area": "Prem Nagar",
+      "latitude": 30.282751,
+      "longitude": 78.046171
+    },
+    "food_type": [
+      "kathi roll",
+      "spring roll",
+      "dosa"
+    ],
+    "description": "Famous for kathi roll, spring roll, dosa in Prem Nagar, Dehradun.",
+    "recommended_by": [],
+    "created_at": "2025-10-02T14:30:22.183Z"
+  },
+  {
+    "_id": "bc9bfd0b0cea47db9ed31a94",
+    "name": "Priya Point",
+    "location": {
+      "city": "Roorkee",
+      "area": "Transport Nagar",
+      "latitude": 30.313957,
+      "longitude": 78.064658
+    },
+    "food_type": [
+      "dosa",
+      "tandoori momo"
+    ],
+    "description": "Famous for dosa, tandoori momo in Transport Nagar, Roorkee.",
+    "recommended_by": [],
+    "created_at": "2025-10-04T14:30:22.183Z"
+  },
+  {
+    "_id": "06afd23d2b844cfe86498a63",
+    "name": "Rahul Corner",
+    "location": {
+      "city": "Roorkee",
+      "area": "Civil Lines",
+      "latitude": 30.054569,
+      "longitude": 77.89407
+    },
+    "food_type": [
+      "samosa",
+      "chaat",
+      "tandoori momo"
+    ],
+    "description": "Famous for samosa, chaat, tandoori momo in Civil Lines, Roorkee.",
+    "recommended_by": [],
+    "created_at": "2025-09-30T14:30:22.183Z"
+  },
+  {
+    "_id": "4bf02b3299e14f98bb630cdf",
+    "name": "Simran Corner",
+    "location": {
+      "city": "Roorkee",
+      "area": "Purvawali",
+      "latitude": 30.225422,
+      "longitude": 77.947675
+    },
+    "food_type": [
+      "momos",
+      "chaat"
+    ],
+    "description": "Famous for momos, chaat in Purvawali, Roorkee.",
+    "recommended_by": [],
+    "created_at": "2025-10-01T14:30:22.183Z"
+  },
+  {
+    "_id": "e3f79d96b3c74fa4ba52205d",
+    "name": "Rahul Corner",
+    "location": {
+      "city": "Dehradun",
+      "area": "Prem Nagar",
+      "latitude": 29.851478,
+      "longitude": 77.865642
+    },
+    "food_type": [
+      "dosa",
+      "samosa"
+    ],
+    "description": "Famous for dosa, samosa in Prem Nagar, Dehradun.",
+    "recommended_by": [],
+    "created_at": "2025-10-04T14:30:22.183Z"
+  },
+  {
+    "_id": "cf30e433fbd646a0af42b71b",
+    "name": "Priya Point",
+    "location": {
+      "city": "Dehradun",
+      "area": "Prem Nagar",
+      "latitude": 30.011604,
+      "longitude": 78.018308
+    },
+    "food_type": [
+      "noodles",
+      "momos"
+    ],
+    "description": "Famous for noodles, momos in Prem Nagar, Dehradun.",
+    "recommended_by": [],
+    "created_at": "2025-10-03T14:30:22.183Z"
+  },
+  {
+    "_id": "b489b3b345474948ac86422b",
+    "name": "Ankit Foods",
+    "location": {
+      "city": "Dehradun",
+      "area": "Prem Nagar",
+      "latitude": 29.915154,
+      "longitude": 78.056066
+    },
+    "food_type": [
+      "pani puri",
+      "kathi roll"
+    ],
+    "description": "Famous for pani puri, kathi roll in Prem Nagar, Dehradun.",
+    "recommended_by": [],
+    "created_at": "2025-10-08T14:30:22.183Z"
+  },
+  {
+    "_id": "ad2fa81b2d9b46eb85232651",
+    "name": "Deepak Point",
+    "location": {
+      "city": "Dehradun",
+      "area": "Prem Nagar",
+      "latitude": 30.053966,
+      "longitude": 77.95795
+    },
+    "food_type": [
+      "spring roll",
+      "samosa",
+      "kulfi"
+    ],
+    "description": "Famous for spring roll, samosa, kulfi in Prem Nagar, Dehradun.",
+    "recommended_by": [],
+    "created_at": "2025-10-04T14:30:22.183Z"
+  },
+  {
+    "_id": "195048ddcbc64e819fc49289",
+    "name": "Ankit Corner",
+    "location": {
+      "city": "Roorkee",
+      "area": "Ram Nagar",
+      "latitude": 30.14158,
+      "longitude": 77.819673
+    },
+    "food_type": [
+      "tandoori momo",
+      "chaat",
+      "kathi roll"
+    ],
+    "description": "Famous for tandoori momo, chaat, kathi roll in Ram Nagar, Roorkee.",
+    "recommended_by": [],
+    "created_at": "2025-10-03T14:30:22.183Z"
+  },
+  {
+    "_id": "1a8f67319e6c4570a6861aa5",
+    "name": "Deepak Corner",
+    "location": {
+      "city": "Roorkee",
+      "area": "Transport Nagar",
+      "latitude": 30.086877,
+      "longitude": 77.851249
+    },
+    "food_type": [
+      "pani puri",
+      "tandoori momo",
+      "momos"
+    ],
+    "description": "Famous for pani puri, tandoori momo, momos in Transport Nagar, Roorkee.",
+    "recommended_by": [],
+    "created_at": "2025-09-29T14:30:22.183Z"
+  },
+  {
+    "_id": "22ac7d6f8e9c4c89afe63d46",
+    "name": "Simran Stall",
+    "location": {
+      "city": "Roorkee",
+      "area": "Civil Lines",
+      "latitude": 30.399636,
+      "longitude": 77.964047
+    },
+    "food_type": [
+      "tandoori momo",
+      "samosa",
+      "spring roll"
+    ],
+    "description": "Famous for tandoori momo, samosa, spring roll in Civil Lines, Roorkee.",
+    "recommended_by": [],
+    "created_at": "2025-09-29T14:30:22.183Z"
+  },
+  {
+    "_id": "6353de91109e42178abb3d17",
+    "name": "Neha Point",
+    "location": {
+      "city": "Roorkee",
+      "area": "Solanipuram",
+      "latitude": 30.211769,
+      "longitude": 77.917663
+    },
+    "food_type": [
+      "noodles",
+      "kulfi"
+    ],
+    "description": "Famous for noodles, kulfi in Solanipuram, Roorkee.",
+    "recommended_by": [],
+    "created_at": "2025-10-03T14:30:22.183Z"
+  },
+  {
+    "_id": "c1d6fd98949148e399ef8858",
+    "name": "Rohit Foods",
+    "location": {
+      "city": "Dehradun",
+      "area": "Garhi Cantt",
+      "latitude": 30.317693,
+      "longitude": 77.989443
+    },
+    "food_type": [
+      "spring roll",
+      "samosa",
+      "momos"
+    ],
+    "description": "Famous for spring roll, samosa, momos in Garhi Cantt, Dehradun.",
+    "recommended_by": [],
+    "created_at": "2025-10-07T14:30:22.183Z"
+  },
+  {
+    "_id": "4f6ce16499ec469aa149d820",
+    "name": "Neha Foods",
+    "location": {
+      "city": "Roorkee",
+      "area": "Ram Nagar",
+      "latitude": 29.859488,
+      "longitude": 78.04155
+    },
+    "food_type": [
+      "dosa",
+      "momos",
+      "kathi roll"
+    ],
+    "description": "Famous for dosa, momos, kathi roll in Ram Nagar, Roorkee.",
+    "recommended_by": [],
+    "created_at": "2025-10-02T14:30:22.183Z"
+  },
+  {
+    "_id": "a500e5f88237463ba759cfd8",
+    "name": "Rohit Stall",
+    "location": {
+      "city": "Dehradun",
+      "area": "ISBT",
+      "latitude": 30.166442,
+      "longitude": 77.879787
+    },
+    "food_type": [
+      "spring roll",
+      "tandoori momo"
+    ],
+    "description": "Famous for spring roll, tandoori momo in ISBT, Dehradun.",
+    "recommended_by": [],
+    "created_at": "2025-09-29T14:30:22.183Z"
+  },
+  {
+    "_id": "51b2c164ed0f417eb3f7a569",
+    "name": "Priya Stall",
+    "location": {
+      "city": "Roorkee",
+      "area": "Civil Lines",
+      "latitude": 30.066418,
+      "longitude": 77.994706
+    },
+    "food_type": [
+      "pani puri",
+      "kulfi",
+      "momos"
+    ],
+    "description": "Famous for pani puri, kulfi, momos in Civil Lines, Roorkee.",
+    "recommended_by": [],
+    "created_at": "2025-10-03T14:30:22.183Z"
+  },
+  {
+    "_id": "60402a73a1dc42698ba8740b",
+    "name": "Deepak Point",
+    "location": {
+      "city": "Roorkee",
+      "area": "Transport Nagar",
+      "latitude": 30.252129,
+      "longitude": 77.905576
+    },
+    "food_type": [
+      "dosa",
+      "kulfi",
+      "spring roll"
+    ],
+    "description": "Famous for dosa, kulfi, spring roll in Transport Nagar, Roorkee.",
+    "recommended_by": [],
+    "created_at": "2025-10-06T14:30:22.183Z"
+  },
+  {
+    "_id": "e5ca71034650463aa0a5771d",
+    "name": "Rahul Foods",
+    "location": {
+      "city": "Roorkee",
+      "area": "Transport Nagar",
+      "latitude": 30.39157,
+      "longitude": 78.074523
+    },
+    "food_type": [
+      "chaat",
+      "pani puri"
+    ],
+    "description": "Famous for chaat, pani puri, chaat in Transport Nagar, Roorkee.",
+    "recommended_by": [],
+    "created_at": "2025-10-01T14:30:22.183Z"
+  },
+  {
+    "_id": "99a403f0948b4292a563a944",
+    "name": "Priya Corner",
+    "location": {
+      "city": "Roorkee",
+      "area": "Civil Lines",
+      "latitude": 29.869295,
+      "longitude": 78.007747
+    },
+    "food_type": [
+      "kathi roll",
+      "dosa",
+      "samosa"
+    ],
+    "description": "Famous for kathi roll, dosa, samosa in Civil Lines, Roorkee.",
+    "recommended_by": [],
+    "created_at": "2025-10-04T14:30:22.183Z"
+  },
+  {
+    "_id": "f2d8b46d16f54a838c647a81",
+    "name": "Priya Stall",
+    "location": {
+      "city": "Roorkee",
+      "area": "Ram Nagar",
+      "latitude": 30.309205,
+      "longitude": 77.870986
+    },
+    "food_type": [
+      "spring roll",
+      "chaat"
+    ],
+    "description": "Famous for spring roll, chaat in Ram Nagar, Roorkee.",
+    "recommended_by": [],
+    "created_at": "2025-10-04T14:30:22.183Z"
+  },
+  {
+    "_id": "9eb66b8f168b459f88e62f9f",
+    "name": "Simran Foods",
+    "location": {
+      "city": "Roorkee",
+      "area": "Purvawali",
+      "latitude": 30.369305,
+      "longitude": 77.806055
+    },
+    "food_type": [
+      "samosa"
+    ],
+    "description": "Famous for samosa, samosa in Purvawali, Roorkee.",
+    "recommended_by": [],
+    "created_at": "2025-10-06T14:30:22.183Z"
+  },
+  {
+    "_id": "73ac70f85e1141e9ad17ba51",
+    "name": "Priya Foods",
+    "location": {
+      "city": "Roorkee",
+      "area": "Solanipuram",
+      "latitude": 30.343992,
+      "longitude": 77.830384
+    },
+    "food_type": [
+      "tandoori momo",
+      "spring roll",
+      "kathi roll"
+    ],
+    "description": "Famous for tandoori momo, spring roll, kathi roll in Solanipuram, Roorkee.",
+    "recommended_by": [],
+    "created_at": "2025-10-02T14:30:22.183Z"
+  },
+  {
+    "_id": "18038d364b284a719d7de843",
+    "name": "Sakshi Foods",
+    "location": {
+      "city": "Roorkee",
+      "area": "Ram Nagar",
+      "latitude": 29.820427,
+      "longitude": 77.99503
+    },
+    "food_type": [
+      "spring roll",
+      "kathi roll"
+    ],
+    "description": "Famous for spring roll, kathi roll, kathi roll in Ram Nagar, Roorkee.",
+    "recommended_by": [],
+    "created_at": "2025-10-01T14:30:22.183Z"
+  },
+  {
+    "_id": "598eaa09cef6467fbcb2a743",
+    "name": "Priya Corner",
+    "location": {
+      "city": "Dehradun",
+      "area": "Clock Tower",
+      "latitude": 29.992868,
+      "longitude": 78.077782
+    },
+    "food_type": [
+      "momos",
+      "pani puri"
+    ],
+    "description": "Famous for momos, pani puri in Clock Tower, Dehradun.",
+    "recommended_by": [],
+    "created_at": "2025-10-07T14:30:22.183Z"
+  },
+  {
+    "_id": "5d80ac64506e4ed4800848ae",
+    "name": "Mohit Foods",
+    "location": {
+      "city": "Dehradun",
+      "area": "Garhi Cantt",
+      "latitude": 30.166314,
+      "longitude": 77.870437
+    },
+    "food_type": [
+      "tandoori momo",
+      "momos"
+    ],
+    "description": "Famous for tandoori momo, momos in Garhi Cantt, Dehradun.",
+    "recommended_by": [],
+    "created_at": "2025-09-29T14:30:22.183Z"
+  },
+  {
+    "_id": "0e03c155d365435dad3fe000",
+    "name": "Simran Stall",
+    "location": {
+      "city": "Roorkee",
+      "area": "Civil Lines",
+      "latitude": 30.052408,
+      "longitude": 77.804919
+    },
+    "food_type": [
+      "kathi roll",
+      "samosa"
+    ],
+    "description": "Famous for kathi roll, samosa in Civil Lines, Roorkee.",
+    "recommended_by": [],
+    "created_at": "2025-10-05T14:30:22.183Z"
+  },
+  {
+    "_id": "37b67170eba449718a6e534d",
+    "name": "Simran Corner",
+    "location": {
+      "city": "Roorkee",
+      "area": "Transport Nagar",
+      "latitude": 30.173753,
+      "longitude": 77.908149
+    },
+    "food_type": [
+      "kathi roll",
+      "spring roll"
+    ],
+    "description": "Famous for kathi roll, spring roll in Transport Nagar, Roorkee.",
+    "recommended_by": [],
+    "created_at": "2025-09-29T14:30:22.183Z"
+  },
+  {
+    "_id": "6bdf98deb8e24012b16e08a1",
+    "name": "Rahul Point",
+    "location": {
+      "city": "Roorkee",
+      "area": "Solanipuram",
+      "latitude": 30.231835,
+      "longitude": 77.84378
+    },
+    "food_type": [
+      "kathi roll"
+    ],
+    "description": "Famous for kathi roll, kathi roll, kathi roll in Solanipuram, Roorkee.",
+    "recommended_by": [],
+    "created_at": "2025-10-03T14:30:22.183Z"
+  },
+  {
+    "_id": "c000400a447a45bf88011766",
+    "name": "Simran Foods",
+    "location": {
+      "city": "Roorkee",
+      "area": "Ram Nagar",
+      "latitude": 30.373978,
+      "longitude": 78.007437
+    },
+    "food_type": [
+      "tandoori momo",
+      "dosa"
+    ],
+    "description": "Famous for tandoori momo, dosa in Ram Nagar, Roorkee.",
+    "recommended_by": [],
+    "created_at": "2025-10-02T14:30:22.183Z"
+  },
+  {
+    "_id": "9fbb90be3ba64238a8c24315",
+    "name": "Sakshi Corner",
+    "location": {
+      "city": "Roorkee",
+      "area": "Civil Lines",
+      "latitude": 30.264953,
+      "longitude": 77.956184
+    },
+    "food_type": [
+      "spring roll"
+    ],
+    "description": "Famous for spring roll, spring roll in Civil Lines, Roorkee.",
+    "recommended_by": [],
+    "created_at": "2025-10-05T14:30:22.183Z"
+  },
+  {
+    "_id": "153543732b3141c09d0119b1",
+    "name": "Simran Corner",
+    "location": {
+      "city": "Roorkee",
+      "area": "Solanipuram",
+      "latitude": 30.338117,
+      "longitude": 77.992962
+    },
+    "food_type": [
+      "kathi roll"
+    ],
+    "description": "Famous for kathi roll, kathi roll in Solanipuram, Roorkee.",
+    "recommended_by": [],
+    "created_at": "2025-10-01T14:30:22.183Z"
+  },
+  {
+    "_id": "0aac443b85fa4984b7c82b59",
+    "name": "Priya Foods",
+    "location": {
+      "city": "Roorkee",
+      "area": "Purvawali",
+      "latitude": 29.975594,
+      "longitude": 77.930241
+    },
+    "food_type": [
+      "pani puri",
+      "noodles",
+      "dosa"
+    ],
+    "description": "Famous for pani puri, noodles, dosa in Purvawali, Roorkee.",
+    "recommended_by": [],
+    "created_at": "2025-09-30T14:30:22.183Z"
+  },
+  {
+    "_id": "24a1beab6b7f4cf09eb29993",
+    "name": "Simran Point",
+    "location": {
+      "city": "Dehradun",
+      "area": "Rajpur Road",
+      "latitude": 29.844713,
+      "longitude": 78.034724
+    },
+    "food_type": [
+      "noodles",
+      "spring roll"
+    ],
+    "description": "Famous for noodles, spring roll in Rajpur Road, Dehradun.",
+    "recommended_by": [],
+    "created_at": "2025-10-05T14:30:22.183Z"
+  },
+  {
+    "_id": "a13aaf80449244adbf251f44",
+    "name": "Simran Foods",
+    "location": {
+      "city": "Dehradun",
+      "area": "Rajpur Road",
+      "latitude": 30.156656,
+      "longitude": 78.079894
+    },
+    "food_type": [
+      "noodles",
+      "samosa",
+      "dosa"
+    ],
+    "description": "Famous for noodles, samosa, dosa in Rajpur Road, Dehradun.",
+    "recommended_by": [],
+    "created_at": "2025-09-30T14:30:22.183Z"
+  },
+  {
+    "_id": "bfa9e93b9b144966826a03cd",
+    "name": "Neha Stall",
+    "location": {
+      "city": "Roorkee",
+      "area": "Ram Nagar",
+      "latitude": 30.254763,
+      "longitude": 77.944905
+    },
+    "food_type": [
+      "kathi roll",
+      "pani puri",
+      "dosa"
+    ],
+    "description": "Famous for kathi roll, pani puri, dosa in Ram Nagar, Roorkee.",
+    "recommended_by": [],
+    "created_at": "2025-10-06T14:30:22.183Z"
+  },
+  {
+    "_id": "ec8c75e57bd6467c822d21b2",
+    "name": "Ankit Point",
+    "location": {
+      "city": "Roorkee",
+      "area": "Purvawali",
+      "latitude": 29.836232,
+      "longitude": 78.037328
+    },
+    "food_type": [
+      "pani puri",
+      "tandoori momo"
+    ],
+    "description": "Famous for pani puri, tandoori momo, tandoori momo in Purvawali, Roorkee.",
+    "recommended_by": [],
+    "created_at": "2025-10-08T14:30:22.183Z"
+  }
+]

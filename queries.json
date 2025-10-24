@@ -1,0 +1,142 @@
+[
+  {
+    "_id": "55acd703f16a41c8bcffa0c8",
+    "user_id": "55a0af480cea4d61a3aea592",
+    "question_text": "Where can I find best kathi roll in Dehradun?",
+    "location": "Dehradun",
+    "timestamp": "2025-09-30T14:30:22.183Z"
+  },
+  {
+    "_id": "9c5460cb3acf4b9781a054fb",
+    "user_id": "5bbdd4ac273f4c8ead9ad526",
+    "question_text": "Where can I find best momos in Dehradun?",
+    "location": "Dehradun",
+    "timestamp": "2025-09-30T14:30:22.183Z"
+  },
+  {
+    "_id": "89fcdd2500e541edbd41d462",
+    "user_id": "6f2031ec913b4ef4a9f0839a",
+    "question_text": "Where can I find best noodles in Dehradun?",
+    "location": "Dehradun",
+    "timestamp": "2025-10-06T14:30:22.183Z"
+  },
+  {
+    "_id": "b511f552d72c4471bbc745c5",
+    "user_id": "55a0af480cea4d61a3aea592",
+    "question_text": "Where can I find best noodles in Dehradun?",
+    "location": "Dehradun",
+    "timestamp": "2025-09-30T14:30:22.183Z"
+  },
+  {
+    "_id": "f4c79fd8d2c247d799a52b1d",
+    "user_id": "5bbdd4ac273f4c8ead9ad526",
+    "question_text": "Where can I find best samosa in Dehradun?",
+    "location": "Dehradun",
+    "timestamp": "2025-10-03T14:30:22.183Z"
+  },
+  {
+    "_id": "bc2c87f46cc64b62a6d3ba35",
+    "user_id": "55a0af480cea4d61a3aea592",
+    "question_text": "Where can I find best samosa in Dehradun?",
+    "location": "Dehradun",
+    "timestamp": "2025-09-30T14:30:22.183Z"
+  },
+  {
+    "_id": "c456d2e80a6842babc47c736",
+    "user_id": "de041c5950f142b79e3443d2",
+    "question_text": "Where can I find best spring roll in Dehradun?",
+    "location": "Dehradun",
+    "timestamp": "2025-09-29T14:30:22.183Z"
+  },
+  {
+    "_id": "3f5e3aaa67684ba5b40c80b6",
+    "user_id": "d0cb9752e0244d548b6f0649",
+    "question_text": "Where can I find best chaat in Roorkee?",
+    "location": "Roorkee",
+    "timestamp": "2025-09-29T14:30:22.184Z"
+  },
+  {
+    "_id": "849a6be4b88649ea882feab1",
+    "user_id": "6f2031ec913b4ef4a9f0839a",
+    "question_text": "Where can I find best kulfi in Dehradun?",
+    "location": "Dehradun",
+    "timestamp": "2025-10-03T14:30:22.184Z"
+  },
+  {
+    "_id": "3d5d8051f74f4ef8b949b313",
+    "user_id": "d0cb9752e0244d548b6f0649",
+    "question_text": "Where can I find best dosa in Roorkee?",
+    "location": "Roorkee",
+    "timestamp": "2025-10-07T14:30:22.184Z"
+  },
+  {
+    "_id": "478c0af27cff4da4bc417d81",
+    "user_id": "d0cb9752e0244d548b6f0649",
+    "question_text": "Where can I find best dosa in Roorkee?",
+    "location": "Roorkee",
+    "timestamp": "2025-10-07T14:30:22.184Z"
+  },
+  {
+    "_id": "34f10806cd87414d9f232536",
+    "user_id": "6f2031ec913b4ef4a9f0839a",
+    "question_text": "Where can I find best dosa in Dehradun?",
+    "location": "Dehradun",
+    "timestamp": "2025-10-06T14:30:22.184Z"
+  },
+  {
+    "_id": "b867c4b0fc0d40b6a56fc00d",
+    "user_id": "55a0af480cea4d61a3aea592",
+    "question_text": "Where can I find best spring roll in Dehradun?",
+    "location": "Dehradun",
+    "timestamp": "2025-09-29T14:30:22.184Z"
+  },
+  {
+    "_id": "8803edb6354e4c78820c45e3",
+    "user_id": "55a0af480cea4d61a3aea592",
+    "question_text": "Where can I find best tandoori momo in Dehradun?",
+    "location": "Dehradun",
+    "timestamp": "2025-09-30T14:30:22.184Z"
+  },
+  {
+    "_id": "65c6fe468fb247b5b29497e5",
+    "user_id": "55a0af480cea4d61a3aea592",
+    "question_text": "Where can I find best tandoori momo in Dehradun?",
+    "location": "Dehradun",
+    "timestamp": "2025-10-07T14:30:22.184Z"
+  },
+  {
+    "_id": "82aadccf7921457282dc8d12",
+    "user_id": "6f2031ec913b4ef4a9f0839a",
+    "question_text": "Where can I find best dosa in Dehradun?",
+    "location": "Dehradun",
+    "timestamp": "2025-10-08T14:30:22.184Z"
+  },
+  {
+    "_id": "996f6d1157844054ac2af7cb",
+    "user_id": "5bbdd4ac273f4c8ead9ad526",
+    "question_text": "Where can I find best tandoori momo in Dehradun?",
+    "location": "Dehradun",
+    "timestamp": "2025-10-01T14:30:22.184Z"
+  },
+  {
+    "_id": "dc53889b8bbf40fda7586bf4",
+    "user_id": "5bbdd4ac273f4c8ead9ad526",
+    "question_text": "Where can I find best kathi roll in Dehradun?",
+    "location": "Dehradun",
+    "timestamp": "2025-09-30T14:30:22.184Z"
+  },
+  {
+    "_id": "1b74a3f35a3f4408935b864e",
+    "user_id": "5bbdd4ac273f4c8ead9ad526",
+    "question_text": "Where can I find best kulfi in Dehradun?",
+    "location": "Dehradun",
+    "timestamp": "2025-10-02T14:30:22.184Z"
+  },
+  {
+    "_id": "b26bc53915aa4cc5a2fe4d2b",
+    "user_id": "d0cb9752e0244d548b6f0649",
+    "question_text": "Where can I find best tandoori momo in Roorkee?",
+    "location": "Roorkee",
+    "timestamp": "2025-10-06T14:30:22.184Z"
+  }
+]
